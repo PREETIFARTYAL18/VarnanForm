@@ -1,0 +1,71 @@
+{
+  "info": {
+    "name": "My Collection",
+    "_postman_id": "49877823-537ec8e0-c332-4e0b-b8ca-07c2b4cc3ccd",
+    "description": "Welcome to Postman! This is your first collection.\n\nCollections are your starting point for building and testing APIs. You can use this one to:\n\n• Group related requests\n• Test your API in real-world scenarios\n• Document and share your requests\n\nUpdate the name and overview whenever you’re ready to make it yours.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Get data",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "",
+          "host": [ "" ]
+        },
+        "description": "This is a GET request and it is used to get data from an endpoint. Use query parameters to specify the resource you want (for example ?id=1). A successful GET response will usually return 200 OK."
+      }
+    },
+    {
+      "name": "Post data",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": ""
+        },
+        "url": {
+          "raw": "",
+          "host": [ "" ]
+        },
+        "description": "This is a POST request that submits data to an API. A successful POST usually returns 200 OK or 201 Created."
+      }
+    },
+    {
+      "name": "Vernan Labs API",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\":\"Preeti Fartyal\",\"email\":\"preetifartyal13@gmail.com\",\"phone\":\"7505096095\",\"message\":\"This is my test message from Postman\"}"
+        },
+        "url": {
+          "raw": "https://vernanbackend.ezlab.in/api/contact-us/",
+          "protocol": "https",
+          "host": [
+            "vernanbackend",
+            "ezlab",
+            "in"
+          ],
+          "path": [
+            "api",
+            "contact-us",
+            ""
+          ]
+        },
+        "description": "POST request to submit contact form data to Vernan Labs backend."
+      }
+    }
+  ],
+  "event": [],
+  "variable": []
+}

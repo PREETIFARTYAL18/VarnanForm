@@ -1,0 +1,137 @@
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f7fafc;
+  color: #333;
+  line-height: 1.5;
+}
+.hero {
+  text-align: center;
+  background: linear-gradient(135deg, #007bff20, #ffffff);
+  padding: 60px 20px;
+}
+
+.hero h1 {
+  margin-bottom: 10px;
+  color: #007bff;
+  font-size: 2.2rem;
+  font-weight: 600;
+}
+
+.hero p {
+  color: #555;
+  font-size: 1rem;
+}
+.container {
+  max-width: 600px;
+  margin: 40px auto;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 30px 25px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.container:hover {
+  transform: translateY(-3px);
+}
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.row {
+  display: flex;
+  gap: 20px;
+}
+
+.input-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: #222;
+  font-size: 0.95rem;
+}
+input,
+textarea {
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  transition: border-color 0.3s, box-shadow 0.3s;
+  outline: none;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+}
+button {
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: #0056b3;
+  transform: scale(1.02);
+}
+
+button:disabled {
+  background: #b0c4de;
+  cursor: not-allowed;
+}
+.response {
+  margin-top: 10px;
+  padding: 12px;
+  border: 1px dashed #ccc;
+  border-radius: 8px;
+  background: #f3f9ff;
+  color: #007bff;
+  font-weight: 500;
+  text-align: center;
+  font-size: 14px;
+}
+.error {
+  color: #e63946;
+  font-size: 12px;
+  margin-top: 4px;
+}
+@media (max-width: 720px) {
+  .container {
+    margin: 20px;
+    padding: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .row {
+    flex-direction: column;
+  }
+
+  .contact-form {
+    gap: 15px;
+  }
+
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+
+  button {
+    width: 100%;
+  }
+}
